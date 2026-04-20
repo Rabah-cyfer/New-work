@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coding Work</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: #06dbc8;
+        }
+        nav {
+            text-align: center;
+            border-radius: 40px;
+            width: 800px;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            margin-top: 20px;
+            background:cyan;
+            position: relative;
+            margin-left: 250px;
+            margin-bottom: 40px;
+        }
+        nav::before{
+            content:"";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                red,
+                orange,
+                yellow,
+                lime,
+                cyan,
+                blue,
+                violet,
+                red
+            );
+            background-size: 400%;
+            z-index:-1;
+            filter:blur(10px);
+            animation:glow 10s linear infinite;
+        }
+        nav a{
+         color: white;
+         text-decoration: none;
+         margin: 0 20px;
+         font-size: 18px;
+         padding: 10px 15px;
+         transition: 0.3s;   
+        }
+        nav a:hover{
+            color: violet;
+            text-shadow: 0 0 10px blue, 0 0 20px violet;
+        }
+        @keyframes glow{
+            0%{background-position: 0%;}
+            100%{background-position: 400%;}
+        }
+        .card {
+            text-align: center;
+            background: yellow;
+            height: 250px;
+            border-radius: 30px;
+            width: 1200px;
+            padding: 35px;
+            margin-left: 39px;
+            box-shadow: 0 8px 16px blue;
+            margin-bottom: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateX(-40px);
+            box-shadow: 0 12px 20px red;
+            cursor: pointer;
+        }
+        footer {
+            background: rgba(171, 206, 107, 0.952);
+            width: 1340px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#Home">Home</a>
+        <a href="#About">About</a>
+        <a href="#Projects">Projects</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+    <section id="Home">
+        <div class="card">
+            <h1>Hello Everyone</h1>
+            <p>Welcome To My Portfloilio Website. My Name is Nankunda Aflah</p>
+            <p>I am Currently a Student at Ronro Virtual Academy.</p>
+            <p> I Study Computer Programming</p>
+            <p>I Have a Dream of Turning This Course Into My Career</p>
+            </div>
+        </section>
+            <section id="About">
+                <div class="card">
+                    <h1>About me</h1>
+                    <p>I am a passionate web developer looking forward to become a Proffesional Web Developer(Creator)</p>
+                <p>I Have Skills In The Following:</p>
+                       <p>HTML, CSS</p>
+                        <p>Javascript</p>
+                        <p> Python</p>
+                </div>
+            </section>
+            <section id="Projects">
+                <div class="card">
+                    <h1>My Projects</h1>
+                    <p>This Section Contains my Projects Made Using HTML CSS and Javascript</p>
+                    <p>Feel Free To Checkout My Marvelous Projects</p>
+                    <p> <a href="Signup.html">Signup Form</a></p>
+                    <p> <a href="Login.html">Login Form</a></p>
+                    <p> <a href="Crypto.html"> Crypto Teens</a></p>
+                    <p> <a href="Card.html">My Hover Card</a></p>
+                </div>
+            </section>
+    </section>
+    <section id="Contact">
+        <footer>
+            <h1>Contacts</h1>
+            <p>If You Have Any Questions About My Projects and My Portfolio?</p>
+            <p>Or Wish To Make You One(Website)</p>
+            <p>Feel Free To Contact Me</p>
+            <p>0756866458</p>
+            <p>0779925088</p>
+            <a href="nankundaaflah@gmial.com">Email me</a>
+        </footer>
+    </section>
+</body>
+</html>

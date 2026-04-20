@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Little Crypto Teens </title>
+    <style>
+        body {
+            background: rgb(55, 55, 139);
+            font-family: Arial;
+            text-emphasis-position: right;
+            text-shadow:cyan;
+        }
+        .card {
+            background: rgb(114, 248, 37);
+            border-radius: 20px;
+            width: 320px;
+            height: 240px;
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin: 20px auto;
+            box-shadow: 0 8px 16px red;
+            text-align: center;
+            position: static;
+        }
+        .card :hover {
+            box-shadow:cyan;
+            cursor: pointer;
+
+        }
+            nav {
+                text-align: center;
+                border-radius: 40px;
+                width: 800px;
+                align-items: center;
+                display: flex;
+                justify-content: center;
+                padding: 20px;
+                margin-top: 20px;
+                background: cyan;
+                position: relative;
+                margin-left: 250px;
+            }
+            nav::before{
+                content:"";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(
+                    90deg,
+                    red,
+                    orange,
+                    yellow,
+                    lime,
+                    cyan,
+                    blue,
+                    violet,
+                    red
+                );
+                background-size: 400%;
+                z-index:-1;
+                filter:blur(10px);
+                animation:glow 10s linear infinite;
+            }
+            nav a{
+             color: white;
+             text-decoration: none;
+             margin: 0 20px;
+             font-size: 18px;
+             padding: 10px 15px;
+             transition: 0.3s;   
+            }
+            nav a:hover{
+                color: violet;
+                text-shadow: 0 0 10px blue, 0 0 20px violet;
+            }
+            @keyframes glow{
+                0%{background-position: 0%;}
+                100%{background-position: 400%;}
+            }
+            img{
+                width: 100%;
+                height: 165px;
+                border-radius: 10px;
+                opacity: 10px;
+            }
+    </style>
+</head>
+<body>
+    <h1>Little Crypto Teens</h1>
+    <nav>
+        <a href="#Home">Home</a>
+        <a href="#Videos">Videos</a>
+        <a href="#Images">Images</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+    <section id="Home">
+            <h2>Welcome to Little Crypto Teens!</h2>
+            <p>Your Ultimate Guide to Cryptocurrency. Whether you're a beginner or an experienced trader, we provide insights, news, and resources to help you navigate the world of digital currencies.</p>
+        <h2>What is Cryptocurrency?</h2>
+        <p>Cryptocurrency is a digital or virtual form of currency that uses cryptography for security. It operates on decentralized networks, typically based on blockchain technology, which ensures transparency and immutability of transactions. Cryptocurrencies can be used for various purposes, including online purchases, investments, and as a means of transferring value across borders without the need for intermediaries like banks.</p>
+    </section>
+    <section id="Videos">
+        <h2>Videos</h2>
+        <div class="card">
+            <p>Learn Crypto Basics</p>
+           <a href="https://youtu.be/SXqfFTmYmT0?si=SjKFDRF35kOeXgbi">Bitcoin Explained</a>
+        </div>
+        <div class="card">
+            <p>How Does A Blockchain Work</p>
+            <p>
+                <a href="https://youtu.be/QJn28fFKUR0?si=xYN3yIr2T2oBV8ls">Block Chain Technology</a>
+            </p>
+        </div>
+        <div class="card">
+            <p>Learn Crypto Trading</p>
+            <a href="https://youtu.be/h2zG0Roj9Bc?si=ZFFYLBFOQpRx7kbg">Trade Crypto </a>
+        </div>
+    </section>
+    <section id="Images">
+        <h2>Images</h2>
+        <div class="card">
+            <p>Cryptocurrency</p>
+            <img src="shubham-dhage-JlijbOtSWuw-unsplash.jpg" alt="">
+            <a href="">Explore more</a>
+        </div>
+        <div class="card">
+            <p>Bitcoin Mining</p>
+            <img src="kanchanara-rhm7H8X5J98-unsplash.jpg" alt="">
+            <a href="unsplash.com">Explore more</a>
+            </div>
+            <div class="card">
+                <p>More Coins in the Market</p>
+                <img src="traxer-rkrSliDBH24-unsplash.jpg" alt="">
+                <a href="">Explore more</a>
+            </div>
+    </section>
+    <section id="Contact">
+        <h2>Contact Us</h2>
+        <p>Have questions or want to learn more about cryptocurrency? Feel free to reach out to us!</p>
+        <p> <a href="https://whatsap.com/channel/0029VbCZuTa0lwglWGN1HV05">Whatsap Me</a></p>
+        <p> <a href="mujitabahaflah@gmail.com">Email Me</a></p>
+        </section>
+</body>
+</html>
